@@ -1,0 +1,39 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+    font-family: sans-serif;
+    margin: 16px
+}
+
+.container{
+    border: 1px solid black;
+    width: 960px;
+    height: 960px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.square{
+    border: 1px solid #eee;
+    box-sizing:border-box;
+}
+
+/* .square:hover {
+    background-color: pink;
+} */
+
+button{
+    background-color: indianred;
+    color: white;
+    font-weight: bold;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+h1{
+    text-decoration: underline;
+}
